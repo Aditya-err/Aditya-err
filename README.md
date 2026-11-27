@@ -1,69 +1,74 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey+there%2C+I'm+Aditya+Prasad+Achary+%F0%9F%91%8B;AI+Engineer+%7C+RL+%26+Computer+Vision;Building+Real-World+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=170&section=header&text=G%20Aditya%20Prasad%20Achary&fontSize=36&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Reinforcement%20Learning%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20GenAI&descAlignY=62&descSize=16" width="100%"/>
 
-**Hyderabad, India** · Building **Reinforcement Learning**, **Computer Vision**, and **GenAI** systems that actually ship.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Aditya--err-0f172a?style=for-the-badge&logo=github)](https://github.com/Aditya-err)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/g-aditya-prasad-achary-err/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-10B981?style=for-the-badge&logo=netlify)](https://aditya-port-err.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-10B981?style=for-the-badge&logo=netlify&logoColor=white)](https://aditya-port-err.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/g-aditya-prasad-achary-err/)
+[![GitHub](https://img.shields.io/badge/GitHub-Aditya--err-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aditya-err)
 
 </div>
 
 ---
 
-### ⚡ About Me
-- 🔭 Currently building **AI-driven control & vision systems** (SUMO + PyTorch RL, RAG pipelines, Real-Time CV)
-- 🧠 Core focus: **Deep Reinforcement Learning**, **Computer Vision**, **NLP / GenAI**, and **interactive ML dashboards**
-- 📊 I care about **rigorous evaluation** — held-out seeds, confidence intervals, statistical tests, and honest benchmarks
-- 🤝 Open to **AI / ML Engineer** & **Data Science** roles and collaborations
+```yaml
+name: Aditya Prasad Achary
+location: Hyderabad, India
+focus:
+  - Deep Reinforcement Learning (PyTorch + SUMO)
+  - Computer Vision & Real-Time Detection (OpenCV, TensorFlow)
+  - GenAI & RAG Pipelines (LLMs, Semantic Search)
+currently: Building Intelligent-Traffic-Signal-Controller & exploring AI Systems
+open_to: AI/ML Engineer · Data Scientist · GenAI Developer roles
+```
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,ts,html,css,git,github,vscode&theme=dark" alt="Tech Stack" />
+</p>
+
+---
+
+### 🚀 Selected Work
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🚦 <a href="https://github.com/Aditya-err/Intelligent-Traffic-Signal-Controller">Intelligent Traffic Signal Controller (RL)</a></h4>
+      <sub><code>PyTorch</code> · <code>SUMO</code> · <code>Streamlit</code> · <code>HTML5 Canvas</code></sub><br/><br/>
+      Shared-DQN signal control on a 3-junction curved Indian LHT corridor. Cuts avg waiting time by <b>25–32% vs Fixed-Time</b> across 90 held-out 1-hour tests with 0 collisions.
+    </td>
+    <td width="50%">
+      <h4>📄 <a href="https://github.com/Aditya-err/RAG-Document-Q-A-Assistant">RAG Document Q&amp;A Assistant</a></h4>
+      <sub><code>Python</code> · <code>Embeddings</code> · <code>LLMs</code></sub><br/><br/>
+      Upload documents and ask natural-language questions powered by semantic vector retrieval and LLM synthesis.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>👁️ <a href="https://github.com/Aditya-err/AI-Face-Recognition-Attendance-System">AI Face Recognition Attendance</a></h4>
+      <sub><code>Python</code> · <code>OpenCV</code> · <code>Deep Learning</code></sub><br/><br/>
+      Real-time face detection and automated identity verification with attendance logging.
+    </td>
+    <td width="50%">
+      <h4>🤟 <a href="https://github.com/Aditya-err/Sign-Language-Recognition-System">Sign Language Recognition</a></h4>
+      <sub><code>Python</code> · <code>Computer Vision</code> · <code>CNN</code></sub><br/><br/>
+      Real-time hand gesture and sign language classification pipeline.
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 Coding Activity
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-err&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="100%" alt="Activity Graph"/>
 </div>
 
----
-
-### 🚀 Featured Project — Intelligent Traffic Signal Controller (RL)
-
-> **3-junction curved Indian LHT corridor** controlled by a **Shared DQN** agent in Eclipse SUMO, reducing average waiting time by **25–32% vs Fixed-Time** across `90` held-out 1-hour tests with `0` collisions, visualized in a **60 FPS HTML5 Canvas + Streamlit dashboard**.
-
 <div align="center">
-  <a href="https://github.com/Aditya-err/Intelligent-Traffic-Signal-Controller">
-    <img src="https://raw.githubusercontent.com/Aditya-err/Intelligent-Traffic-Signal-Controller/main/v2/docs/images/v2_corridor_demo.gif" width="760" alt="Intelligent Traffic Signal Controller Demo"/>
-  </a>
-</div>
-
----
-
-### 📌 Other Highlights
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **[RAG Document Q&A Assistant](https://github.com/Aditya-err/RAG-Document-Q-A-Assistant)** | Upload documents and query them via semantic embeddings + LLMs | `Python`, `RAG`, `LLMs` |
-| **[AI Face Recognition Attendance](https://github.com/Aditya-err/AI-Face-Recognition-Attendance-System)** | Real-time face detection & automated attendance logging | `Python`, `OpenCV`, `DL` |
-| **[Sign Language Recognition](https://github.com/Aditya-err/Sign-Language-Recognition-System)** | Real-time hand gesture / sign classification | `Python`, `Computer Vision` |
-| **[WindPad OS Controller](https://github.com/Aditya-err/WindPad-Os-Controller)** | Wireless smartphone-to-PC mouse, keyboard & shortcut hub | `HTML`, `Networking` |
-| **[Handwritten Digit CNN](https://github.com/Aditya-err/Handwritten-Digit-Recognition-System-using-CNN)** | Interactive digit recognition powered by CNN | `CNN`, `TypeScript` |
-
----
-
-### 📈 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aditya-err&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-err&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-err&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-err&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
