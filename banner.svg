@@ -1,19 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+  <defs>
+    <radialGradient id="scrim" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.88"/>
+      <stop offset="70%" stop-color="#0d1117" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.0"/>
+    </radialGradient>
+    <pattern id="blueGrid" width="150" height="150" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="24" height="24" rx="4" fill="#0f2942"/><rect x="32" y="2" width="24" height="24" rx="4" fill="#1e40af"/><rect x="62" y="2" width="24" height="24" rx="4" fill="#0284c7"/><rect x="92" y="2" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="122" y="2" width="24" height="24" rx="4" fill="#0f2942"/>
+      <rect x="2" y="32" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="32" y="32" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="62" y="32" width="24" height="24" rx="4" fill="#0f2942"/><rect x="92" y="32" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="122" y="32" width="24" height="24" rx="4" fill="#0284c7"/>
+      <rect x="2" y="62" width="24" height="24" rx="4" fill="#0f2942"/><rect x="32" y="62" width="24" height="24" rx="4" fill="#0284c7"/><rect x="62" y="62" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="92" y="62" width="24" height="24" rx="4" fill="#0f2942"/><rect x="122" y="62" width="24" height="24" rx="4" fill="#1e40af"/>
+      <rect x="2" y="92" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="32" y="92" width="24" height="24" rx="4" fill="#0f2942"/><rect x="62" y="92" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="92" y="92" width="24" height="24" rx="4" fill="#0284c7"/><rect x="122" y="92" width="24" height="24" rx="4" fill="#38bdf8"/>
+      <rect x="2" y="122" width="24" height="24" rx="4" fill="#1e40af"/><rect x="32" y="122" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="62" y="122" width="24" height="24" rx="4" fill="#0f2942"/><rect x="92" y="122" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="122" y="122" width="24" height="24" rx="4" fill="#0f2942"/>
+    </pattern>
+  </defs>
   <rect width="900" height="190" fill="#0d1117" rx="12"/>
-  <g opacity="0.55">
-    <rect x="20" y="18" width="24" height="24" rx="4" fill="#0f2942"/><rect x="50" y="18" width="24" height="24" rx="4" fill="#1e40af"/><rect x="80" y="18" width="24" height="24" rx="4" fill="#0284c7"/><rect x="110" y="18" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="140" y="18" width="24" height="24" rx="4" fill="#0f2942"/>
-    <rect x="20" y="48" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="50" y="48" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="80" y="48" width="24" height="24" rx="4" fill="#0f2942"/><rect x="110" y="48" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="140" y="48" width="24" height="24" rx="4" fill="#0284c7"/>
-    <rect x="20" y="78" width="24" height="24" rx="4" fill="#0f2942"/><rect x="50" y="78" width="24" height="24" rx="4" fill="#0284c7"/><rect x="80" y="78" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="110" y="78" width="24" height="24" rx="4" fill="#0f2942"/><rect x="140" y="78" width="24" height="24" rx="4" fill="#1e40af"/>
-    <rect x="20" y="108" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="50" y="108" width="24" height="24" rx="4" fill="#0f2942"/><rect x="80" y="108" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="110" y="108" width="24" height="24" rx="4" fill="#0284c7"/><rect x="140" y="108" width="24" height="24" rx="4" fill="#38bdf8"/>
-    <rect x="20" y="138" width="24" height="24" rx="4" fill="#1e40af"/><rect x="50" y="138" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="80" y="138" width="24" height="24" rx="4" fill="#0f2942"/><rect x="110" y="138" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="140" y="138" width="24" height="24" rx="4" fill="#0f2942"/>
-
-    <rect x="736" y="18" width="24" height="24" rx="4" fill="#0f2942"/><rect x="766" y="18" width="24" height="24" rx="4" fill="#0284c7"/><rect x="796" y="18" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="826" y="18" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="856" y="18" width="24" height="24" rx="4" fill="#0f2942"/>
-    <rect x="736" y="48" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="766" y="48" width="24" height="24" rx="4" fill="#0f2942"/><rect x="796" y="48" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="826" y="48" width="24" height="24" rx="4" fill="#0f2942"/><rect x="856" y="48" width="24" height="24" rx="4" fill="#0284c7"/>
-    <rect x="736" y="78" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="766" y="78" width="24" height="24" rx="4" fill="#1e40af"/><rect x="796" y="78" width="24" height="24" rx="4" fill="#0f2942"/><rect x="826" y="78" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="856" y="78" width="24" height="24" rx="4" fill="#1d4ed8"/>
-    <rect x="736" y="108" width="24" height="24" rx="4" fill="#0f2942"/><rect x="766" y="108" width="24" height="24" rx="4" fill="#0ea5e9"/><rect x="796" y="108" width="24" height="24" rx="4" fill="#1d4ed8"/><rect x="826" y="108" width="24" height="24" rx="4" fill="#0f2942"/><rect x="856" y="108" width="24" height="24" rx="4" fill="#0ea5e9"/>
-    <rect x="736" y="138" width="24" height="24" rx="4" fill="#0284c7"/><rect x="766" y="138" width="24" height="24" rx="4" fill="#0f2942"/><rect x="796" y="138" width="24" height="24" rx="4" fill="#38bdf8"/><rect x="826" y="138" width="24" height="24" rx="4" fill="#1e40af"/><rect x="856" y="138" width="24" height="24" rx="4" fill="#0f2942"/>
-  </g>
-  <text x="450" y="82" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="34" font-weight="700">G Aditya Prasad Achary</text>
+  <rect x="12" y="10" width="876" height="170" fill="url(#blueGrid)" opacity="0.6" rx="8"/>
+  <rect width="900" height="190" fill="url(#scrim)" rx="12"/>
+  <text x="450" y="82" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="35" font-weight="700">G Aditya Prasad Achary</text>
   <text x="450" y="118" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600">&gt;_ AI Engineer · Deep RL · Computer Vision · GenAI</text>
-  <text x="450" y="148" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Hyderabad, India · Building Real-World Intelligent Systems</text>
+  <text x="450" y="148" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Hyderabad, India · Building Real-World Intelligent Systems</text>
 </svg>
