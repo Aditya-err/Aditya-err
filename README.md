@@ -86,7 +86,7 @@
 ### 🟦 Live Coding Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-err&bg_color=0d1117&color=38bdf8&line=0284c7&point=7dd3fc&area=true&hide_border=true" width="100%" alt="Blue Activity Graph"/>
+  <img src="https://ghchart.rshah.org/0284c7/Aditya-err" width="100%" alt="Aditya-err Blue Contribution Chart" />
 </div>
 
 <div align="center">
